@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dicom": {
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "cwd": "/Users/berkdurmus/work/dicom",
+      "env": {
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
